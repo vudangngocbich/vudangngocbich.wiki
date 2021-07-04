@@ -1,4 +1,4 @@
-[Mở tài khoản chứng khoán Online](https://motaikhoanchungkhoan.com/)
+[Cách mở tài khoản chứng khoán Techcombank](https://motaikhoanchungkhoan.com/)
 Việc mở tài khoản chứng khoán để đầu tư đang được nhiều người Việt trẻ ưu tiên lựa chọn hơn so với việc gửi tiết kiệm ngân hàng. Chứng khoán được đánh giá là một kênh đầu tư khả thi và hiệu quả, bạn chỉ cần một số vốn nhỏ là đã có thể tham gia ngay vào thi trường, với sự đa dạng danh mục đầu tư, nhiều ngành nghề khác nhau để bạn có thể lựa chọn.
 
 Chứng khoán có thể đem lại nguồn thu nhập thụ động thông qua việc nhận cổ tức, tính thanh khoản cao bạn có thể bán được cổ phiếu ngay lập tức để thu về tiền mặt khi cần thiết. Ngoài ra, trong quá trình đầu tư sẽ giúp bạn hiểu dần hơn về hoạt động của thị trường chứng khoán cũng như những rủi ro mà nó có thể đem lại, để bạn có thể đưa ra được các danh mục đầu tư hiệu quả giúp gia tăng tài sản của bạn.
